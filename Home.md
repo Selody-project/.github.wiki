@@ -24,7 +24,7 @@
 # **Team member**
 
 |Name|Location|Phone|Part|E-mail|
-|:------:|:---:|:---:|:---:|:---:|
+|:------:|:---:|:---:|:---:|
 |박서연|공덕역|PD|kimyusintwo@gmail.com|
 |김영훈|오목교역|FE|sunnysunny2878@gmail.com|
 |양한준|금천구청역|FE|rkekqmf0926@gmail.com|
