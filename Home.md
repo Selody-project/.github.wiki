@@ -30,7 +30,7 @@
 |양한준|금천구청역|FE|rkekqmf0926@gmail.com|
 |서한이|미금역|BE|97970zz@gmail.com|
 |이승우|도화역|BE|hanyiseo12@gmail.com|
-|최태호|||BE|tmddn9803@naver.com|
+|최태호|BE|tmddn9803@naver.com|
 |장혜리|약수역|PM|hyelee05059@gmail.com|
 
 # **Team Collaboration Tool**
