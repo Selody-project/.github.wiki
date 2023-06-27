@@ -34,6 +34,4 @@
 |장혜리|약수역|PM|hyelee05059@gmail.com|
 
 # **Team Collaboration Tool**
-- [Figma](https://www.figma.com/file/oYhybAGpesOZUVtuuR33Uy/XeRN-화면-기획?type=design&node-id=0-1&t=RfKd3yMQHIusJGoC-0)
-
-(https://www.figma.com/file/oYhybAGpesOZUVtuuR33Uy/XeRN-%ED%99%94%EB%A9%B4-%EA%B8%B0%ED%9A%8D?type=design&node-id=0-1&t=RfKd3yMQHIusJGoC-(https://www.figma.com/file/oYhybAGpesOZUVtuuR33Uy/XeRN-%ED%99%94%EB%A9%B4-%EA%B8%B0%ED%9A%8D?type=design&node-id=0-1&t=RfKd3yMQHIusJGoC-0))
+- [Figma](https://www.figma.com/file/0DntdWBm9xJ6tm2XuZ024H/XeRN?type=design&mode=design&t=9om7D9b61vcuxvmN-0)
