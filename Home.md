@@ -33,5 +33,11 @@
 |최태호|,|BE|tmddn9803@naver.com|
 |장혜리|약수역|PM|hyelee05059@gmail.com|
 
+
+# **미팅 시간**
+- 전체 회의: 매주 토요일 1:00 PM
+- Frontend: 매주 수요일 10:00 AM
+- Backend: 매주 월요일 11:00 AM
+
 # **Team Collaboration Tool**
 - [Figma](https://www.figma.com/file/0DntdWBm9xJ6tm2XuZ024H/XeRN?type=design&mode=design&t=9om7D9b61vcuxvmN-0)
