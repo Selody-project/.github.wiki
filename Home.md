@@ -27,8 +27,8 @@
 |:---:|:----:|:---:|:---:|
 |박서연|공덕역|PD|kimyusintwo@gmail.com|
 |김영훈|오목교역|FE|rkekqmf0926@gmail.com|
-|양한준|금천구청역|FE||
-|서한이|미금역|BE|97970zz@gmail.com|
+|양한준|금천구청역|FE|97970zz@gmail.com|
+|서한이|미금역|BE||
 |이승우|도화역|BE|winner9803@gmail.com|
 |최태호|,|BE|cth6809@gmail.com|
 |장혜리|약수역|PM|hyelee05059@gmail.com|
