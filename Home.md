@@ -33,6 +33,7 @@
 |최태호|N/A|BE|cth6809@gmail.com|
 |장혜리|약수역|PM|hyelee05059@gmail.com|
 |이지수|N/A|PD|2jisua@gmail.com |
+|구장우|N/A|FE|1997wkddn@gmail.com |
 
 # **미팅 시간**
 - 전체 회의: 매주 토요일 1:00 PM
